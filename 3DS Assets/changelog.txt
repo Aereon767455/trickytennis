@@ -1,0 +1,15 @@
+Tricky Tennis 3DS v1.0.0
+  Initial Release.
+
+Tricky Tennis 3DS v1.0.1
+  Minor bugfix patch.
+- Career Mode text that should have displayed before the level started now properly displays instead of being skipped.
+- Minor controls change.
+
+Tricky Tennis 3DS v1.0.2
+  Minor bugfix patch.
+- Quit to menu button was not working correctly, so it was removed.
+- Might add it back eventually if I can figure out why.
+
+Tricky Tennis 3DS v1.0.3
+  Release.
