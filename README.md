@@ -14,17 +14,17 @@ Originally designed for a Game Jam in 2019 but never released, this answers the 
 
 ★ ★ ★ 3DS Controls ★ ★ ★
 
-Navigate menus with the Circle Pad
-Confirm menu selections with A
-Player 1 controls their paddle with the Circle Pad
-(Versus Mode only) Player 2 controls their paddle with A / B / X / Y
-Quit to menu mid-match with Start
+- Navigate menus with the Circle Pad
+- Confirm menu selections with A
+- Player 1 controls their paddle with the Circle Pad
+- (Versus Mode only) Player 2 controls their paddle with A / B / X / Y
+- Quit to menu mid-match with Start
 
 ★ ★ ★ Credits ★ ★ ★
 
-Programming - Aereon767455
-Graphics - Aereon767455
-Music - DL Sounds
-Beta Testing - Mikey76500
-Beta Testing - Hommeldraak
-Packaging Software - Scratch Everywhere!
+- Programming - Aereon767455
+- Graphics - Aereon767455
+- Music - DL Sounds
+- Beta Testing - Mikey76500
+- Beta Testing - Hommeldraak
+- Packaging Software - Scratch Everywhere!
